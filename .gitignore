@@ -1,0 +1,24 @@
+# Godot caches, local credentials and release products
+.godot/
+.import/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.pck
+*.exe
+*.zip
+*.x86_64
+__pycache__/
+/build/
+/Frostline-Windows-*/
+/Frostline/deployment.cfg
+/Frostline/override.cfg
+# Local player photos and screenshots of the private build
+/Frostline/faces.png
+/Frostline/faces.png.import
+/Frostline/fifth.png
+/Frostline/fifth.png.import
+/*.png
+/Как играть.txt
